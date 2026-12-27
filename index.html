@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Play with Vee: a live 3D model in the 3D Viewer plugin for WordPress</title>
+<meta name="description" content="Spin, zoom, recolour and light up Vee, a live 3D robot, to see what your customers can do with the 3D Viewer plugin for WordPress and WooCommerce.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="hero-tour.css">
+<link rel="stylesheet" href="hero-play.css">
+<style>
+	/* Stand-in for the theme's hero layout. Only the right-hand frame matters here. */
+	*{box-sizing:border-box}
+	body{margin:0;font-family:Manrope,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;color:#070127;background:#fff linear-gradient(#f6f9ff,#fff)}
+	.note{margin:0;padding:8px 16px;font-size:12px;font-weight:600;color:#485781;background:#fff7e8;border-bottom:1px solid #f3dfb5;text-align:center}
+	.note button{font:inherit;font-weight:700;margin-left:8px;border:1px solid #e0c58a;background:#fff;border-radius:999px;padding:3px 10px;cursor:pointer}
+	.bPluginsProductHero{max-width:1240px;margin:0 auto;padding:72px 16px}
+	.hero{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:64px;align-items:center}
+	.eyebrow{display:inline-block;margin:0 0 20px;font-size:12px;font-weight:700;letter-spacing:.04em;color:#146ef5;background:#eaf2ff;border:1px solid #cfe0fb;border-radius:999px;padding:7px 14px}
+	.title{margin:0 0 24px;font-size:clamp(36px,5vw,66px);line-height:1.02;font-weight:800;letter-spacing:-.02em}
+	.description{max-width:490px;font-size:17px;line-height:1.55;font-weight:500;color:#485781}
+	.buttons{display:flex;gap:12px;margin-top:28px}
+	.buttons a{display:inline-block;font-weight:700;text-decoration:none;border-radius:8px;padding:14px 26px}
+	.buttons .primary{color:#fff;background:#146ef5}
+	.buttons .outline-primary{color:#070127;border:1px solid #e7edf8;background:#fff}
+	.frame{position:relative;overflow:hidden;background:#fff;border:1px solid rgba(20,110,245,.14);border-radius:17px;box-shadow:0 42px 84px -33px rgba(30,42,90,.55)}
+	.bar{display:flex;gap:7px;padding:13px 15px}
+	.bar span{width:9px;height:9px;border-radius:50%;background:#ff5f57}
+	.bar span:nth-child(2){background:#febc2e}
+	.bar span:nth-child(3){background:#28c840}
+	@media (max-width:900px){.hero{grid-template-columns:1fr;gap:32px}.bPluginsProductHero{padding:32px 14px}}
+</style>
+</head>
+<body>
+<section class="wp-block-bpl-product-hero" id="hero">
+<div class="bPluginsProductHero alignwide">
+<div class="hero">
+	<div class="content">
+		<p class="eyebrow">WORDPRESS 3D MODEL VIEWER PLUGIN</p>
+		<h1 class="title">Add Interactive 3D Models to WordPress</h1>
+		<div class="description"><p>Meet Vee, a live 3D model running in the <strong>3D Viewer plugin</strong>. Spin him, zoom in, change his colour and find his hotspots, then give your own products the same treatment. No coding required.</p></div>
+		<div class="buttons"><a class="wp-element-button primary" href="https://bplugins.com/products/3d-viewer/pricing/">Buy Now</a><a class="wp-element-button outline-primary" href="https://3d-viewer.bplugins.com/industry-demos/">View Demo</a></div>
+	</div>
+	<div class="media">
+		<div class="frame">
+			<div class="bar" aria-hidden="true"><span></span><span></span><span></span></div>
+
+			<!-- Everything it needs: this block, hero-tour.css, hero-play.css, play-config.js, hero-play.js, the model files and audio/. -->
+			<div class="heroTour heroPlay">
+				<div class="htStage">
+					<model-viewer src="assets/vee.gltf" alt="Vee, an animated 3D robot character. Drag to rotate, scroll to zoom." rotation-per-second="40deg" auto-rotate-delay="0" ar ar-modes="webxr scene-viewer quick-look" camera-controls camera-orbit="18deg 80deg 105%" animation-crossfade-duration="350" shadow-intensity="1" shadow-softness="0.9" environment-image="neutral" exposure="1.05" interaction-prompt="none" touch-action="pan-y" loading="eager" reveal="auto"><span slot="ar-button"></span></model-viewer>
+					<div class="htTop"><span class="htLive"><i aria-hidden="true"></i>Live 3D · try me</span></div>
+					<div class="htLoading">Loading 3D…</div>
+				</div>
+			</div>
+
+		</div>
+	</div>
+</div>
+</div>
+</section>
+<script src="play-config.js"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/@google/model-viewer@3.5.0/dist/model-viewer-umd.min.js"></script>
+<script defer src="hero-play.js"></script>
+</body>
+</html>

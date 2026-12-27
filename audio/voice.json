@@ -1,0 +1,19 @@
+{
+	"welcome": "welcome.mp3",
+	"nudge": "nudge.mp3",
+	"finish": "finish.mp3",
+	"spin-ask": "spin-ask.mp3",
+	"spin-done": "spin-done.mp3",
+	"zoom-ask": "zoom-ask.mp3",
+	"zoom-done": "zoom-done.mp3",
+	"colour-ask": "colour-ask.mp3",
+	"colour-done": "colour-done.mp3",
+	"pins-ask": "pins-ask.mp3",
+	"pins-done": "pins-done.mp3",
+	"move-ask": "move-ask.mp3",
+	"move-done": "move-done.mp3",
+	"auto-ask": "auto-ask.mp3",
+	"auto-done": "auto-done.mp3",
+	"light-ask": "light-ask.mp3",
+	"light-done": "light-done.mp3"
+}
